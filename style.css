@@ -1,3 +1,129 @@
 body {
    Margin: 10px;
 }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #0b0d10;
+  color: #e8eaed;
+  line-height: 1.6;
+}
+
+a { color: #4aa8ff; }
+
+/* ---------- Navigation ---------- */
+header {
+  background: #14181d;
+  border-bottom: 1px solid #262c33;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+nav ul a {
+  color: #c4c9d0;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+}
+
+nav ul a:hover { background: #222831; color: #fff; }
+nav ul a.active { background: #4aa8ff; color: #0b0d10; font-weight: 600; }
+
+/* ---------- Layout ---------- */
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+section { margin-bottom: 50px; }
+h1 { font-size: 2.2rem; margin-bottom: 12px; }
+h2 { font-size: 1.5rem; margin-bottom: 14px; }
+
+.hero {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.headshot {
+  width: 260px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.hero > div { flex: 1; min-width: 260px; }
+
+/* ---------- Buttons & links ---------- */
+.button {
+  display: inline-block;
+  margin: 12px 10px 0 0;
+  padding: 10px 20px;
+  background: #4aa8ff;
+  color: #0b0d10;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.button.outline {
+  background: transparent;
+  color: #4aa8ff;
+  border: 2px solid #4aa8ff;
+}
+
+.links { list-style: none; }
+.links li { margin-bottom: 8px; }
+
+/* ---------- Project cards ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #14181d;
+  border: 1px solid #262c33;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.card h3 { margin-bottom: 8px; }
+
+footer {
+  text-align: center;
+  padding: 24px;
+  color: #8a919a;
+  border-top: 1px solid #262c33;
+}
