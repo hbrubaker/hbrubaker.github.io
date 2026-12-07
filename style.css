@@ -137,3 +137,36 @@ footer {
   border-radius: 6px;
   margin-bottom: 14px;
 }
+
+/* ---------- Contact form ---------- */
+form label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: 600;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  background: #0b0d10;
+  color: #e8eaed;
+  border: 1px solid #262c33;
+  border-radius: 6px;
+  font: inherit;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: 2px solid #4aa8ff;
+  border-color: #4aa8ff;
+}
+
+form button.button {
+  margin-top: 18px;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+}
