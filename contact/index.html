@@ -1,1 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Harry Brubaker</title>
+  <link rel="stylesheet" href="style.css">
 
+  <style>
+    /* ===== CHANGE YOUR COLORS HERE ===== */
+    body {
+      background-color: #00205b;  /* page background */
+      color: #ffffff;             /* text color */
+    }
+    h1 {
+      color: #f76900;             /* heading color */
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">Harry Brubaker</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about/index.html">About Me</a></li>
+        <li><a href="work/index.html">Work</a></li>
+        <li><a href="assignments/index.html">Assignments</a></li>
+        <li><a href="final/index.html">Final</a></li>
+        <li><a href="resume/index.html">Resume</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact</h1>
+    <p>I'm always happy to hear from editors, fellow reporters and readers. Send me a message below or reach me directly.</p>
+
+    <div class="grid">
+
+      <!-- ===== CONTACT FORM ===== -->
+      <div class="card">
+        <h3>Send me a message</h3>
+        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="_subject">
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+
+          <!-- spam trap: real visitors never see or fill this -->
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+          <button type="submit" class="button">Send message</button>
+        </form>
+      </div>
+
+      <!-- ===== DIRECT CONTACT ===== -->
+      <div class="card">
+        <h3>Reach me directly</h3>
+        <ul class="links">
+          <li>Email: <a href="mailto:hpbrubak@syr.edu">hpbrubak@syr.edu</a></li>
+          <li>LinkedIn: <a href="https://www.linkedin.com/in/harry-brubaker-150526397/" target="_blank" rel="noopener">Harry Brubaker</a></li>
+          <li>Instagram: <a href="https://www.instagram.com/hbrubaker10/" target="_blank" rel="noopener">@hbrubaker10</a></li>
+          <li>Facebook: <a href="https://www.facebook.com/people/Harry-Brubaker/pfbid0NzEueFpnZpLGYMuADVZYyEU7uumkPQMDGS6iU2JTexyBKgAopc3LzDjbFAqGQkmXl/" target="_blank" rel="noopener">Harry Brubaker</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Harry Brubaker</p>
+  </footer>
+
+</body>
+</html>
