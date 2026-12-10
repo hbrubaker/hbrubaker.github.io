@@ -27,7 +27,7 @@
         <li><a href="../about/index.html">About Me</a></li>
         <li><a href="../work/index.html">Work</a></li>
         <li><a href="../assignments/index.html">Assignments</a></li>
-        <li><a href="../final/index.html" class="active">Final</a></li>
+        <li><a href="index.html" class="active">Final</a></li>
         <li><a href="../resume/index.html">Resume</a></li>
         <li><a href="../contact.html">Contact</a></li>
       </ul>
@@ -35,11 +35,46 @@
   </header>
 
   <main>
-    <h1>Final</h1>
+    <h1>How America Voted in 2024</h1>
+    <p>A look at how voters split between red and blue in the 2024 national election, who turned out, and how the results compare with 2020.</p>
 
-    <!-- ⬇⬇⬇ FINAL PROJECT GOES HERE (replace this line) ⬇⬇⬇ -->
-    <p>Coming soon ...</p>
-    <!-- ⬆⬆⬆ END OF FINAL PROJECT SECTION ⬆⬆⬆ -->
+    <!-- ===== SECTION 1: THE MAP ===== -->
+    <section>
+      <h2>The National Picture</h2>
+      <p>At first glance, the 2024 map looks like a sweeping Republican victory, but the election was decided by narrow margins in a handful of battleground states. Donald Trump won 312 electoral votes to Kamala Harris's 226 and swept all seven battlegrounds, which together carry 93 electoral votes. He won Wisconsin, Michigan and Pennsylvania with just 49.6%, 49.7% and 50.2% of the vote. Landslides like Wyoming's 71.6% and West Virginia's 70% were far more lopsided, yet they added only a few electoral votes next to the contests that were close. The sections below look at who turned out to vote and how the picture changed from 2020.</p>
+
+      <div class="chart">
+        <iframe title="United States 2024 National Election Results" aria-label="Map" id="datawrapper-chart-HiHSM" src="https://datawrapper.dwcdn.net/HiHSM/1/" scrolling="no" frameborder="0" height="560"></iframe>
+      </div>
+      <p class="caption">Source: Federal Election Commission - 2024 Election Results - Map made with Datawrapper.</p>
+    </section>
+
+    <!-- ===== SECTION 2: YOUNGER VS. OLDER VOTERS ===== -->
+    <section>
+      <h2>Younger vs. older voters</h2>
+      <p>Write your analysis of turnout and voting choices by age group here.</p>
+
+      <!-- Paste your next Datawrapper chart here, inside this wrapper:
+      <div class="chart">
+        <iframe title="CHART TITLE" aria-label="Chart" src="https://datawrapper.dwcdn.net/XXXXX/1/" scrolling="no" frameborder="0" height="450"></iframe>
+      </div>
+      <p class="caption">Source: ...</p>
+      -->
+    </section>
+
+    <!-- ===== SECTION 3: 2020 VS. 2024 ===== -->
+    <section>
+      <h2>2020 vs. 2024</h2>
+      <p>Write how the results changed between the two elections here.</p>
+    </section>
+
+    <!-- ===== SOURCES & METHODOLOGY ===== -->
+    <section>
+      <h2>Sources and methodology</h2>
+      <ul class="links">
+        <li>List each data source and a link to it here.</li>
+      </ul>
+    </section>
 
     <section>
       <h2>Contact Me</h2>
@@ -56,19 +91,26 @@
         <li><a href="https://www.instagram.com/hbrubaker10/" target="_blank" rel="noopener">Instagram</a></li>
       </ul>
     </section>
-
-    <section>
-      <h2>My Github</h2>
-      <ul class="links">
-        <li><a href="https://hbrubaker.github.io" target="_blank" rel="noopener">Github Page</a></li>
-        <li><a href="https://github.com/hbrubaker/hbrubaker.github.io" target="_blank" rel="noopener">Github Repository</a></li>
-      </ul>
-    </section>
   </main>
 
   <footer>
     <p>&copy; 2026 Harry Brubaker</p>
   </footer>
+
+  <!-- Makes every Datawrapper chart resize itself to fit (keep this once, at the bottom) -->
+  <script>
+    window.addEventListener("message", function (e) {
+      if (e.data["datawrapper-height"] === undefined) return;
+      var frames = document.querySelectorAll("iframe");
+      for (var id in e.data["datawrapper-height"]) {
+        for (var i = 0; i < frames.length; i++) {
+          if (frames[i].contentWindow === e.source) {
+            frames[i].style.height = e.data["datawrapper-height"][id] + "px";
+          }
+        }
+      }
+    });
+  </script>
 
 </body>
 </html>
