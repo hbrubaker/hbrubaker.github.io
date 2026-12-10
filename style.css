@@ -170,3 +170,24 @@ form button.button {
   font: inherit;
   font-weight: 600;
 }
+
+
+/* ---------- Charts (Datawrapper embeds) ---------- */
+.chart {
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 12px 0 8px;
+}
+
+.chart iframe {
+  display: block;
+  width: 100%;
+  border: none;
+}
+
+.caption {
+  color: #c4c9d0;
+  font-size: 0.9rem;
+  margin-bottom: 30px;
+}
