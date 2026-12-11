@@ -191,3 +191,12 @@ form button.button {
   font-size: 0.9rem;
   margin-bottom: 30px;
 }
+
+
+/* ---------- Intro paragraph above cards ---------- */
+.intro {
+  max-width: 75ch;          /* keeps lines a comfortable reading length */
+  margin-bottom: 36px;      /* the gap before the cards */
+  padding-bottom: 24px;
+  border-bottom: 1px solid #262c33;   /* thin divider line */
+}
