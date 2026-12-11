@@ -200,3 +200,62 @@ form button.button {
   padding-bottom: 24px;
   border-bottom: 1px solid #262c33;   /* thin divider line */
 }
+
+/* ---------- Home page polish ---------- */
+.eyebrow {
+  color: #f76900;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+}
+
+.headshot {
+  border: 3px solid #f76900;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 6px;
+}
+
+.chips span {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  padding: 4px 14px;
+  font-size: 0.9rem;
+}
+
+.more { margin-top: 18px; font-weight: 600; }
+
+/* hover effects */
+.card {
+  transition: transform 0.2s, border-color 0.2s;
+}
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #f76900;
+}
+.button {
+  transition: transform 0.15s, background 0.2s;
+}
+.button:hover {
+  transform: translateY(-2px);
+}
+
+/* gentle fade-in on page load */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: none; }
+}
+.hero, main > section {
+  animation: fadeUp 0.6s ease both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero, main > section, .card, .button { animation: none; transition: none; }
+}
