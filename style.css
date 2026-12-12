@@ -264,3 +264,10 @@ form button.button {
   margin: 32px 0;
   max-width: 450px;
 }
+
+
+.intro {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
