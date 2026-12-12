@@ -259,3 +259,8 @@ form button.button {
 @media (prefers-reduced-motion: reduce) {
   .hero, main > section, .card, .button { animation: none; transition: none; }
 }
+
+.about-photo {
+  margin: 32px 0;
+  max-width: 450px;
+}
